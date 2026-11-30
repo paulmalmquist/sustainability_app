@@ -5,18 +5,18 @@ import { fileURLToPath } from "node:url";
 // src/engine/marketData.ts
 var current = {
 	inflation: {
-		"breakeven10y": .0225,
-		"forward5y5y": .0219,
+		"breakeven10y": .0221,
+		"forward5y5y": .0216,
 		"cpiYoY": .0408,
 		"cpiYoYMonth": "2026-10",
 		"cpiPeak2022": .0898,
-		"asOf": "2026-11-23",
+		"asOf": "2026-11-30",
 		"source": "FRED: 10-year breakeven inflation (T10YIE), 5-year forward inflation expectation (T5YIFR), CPI (CPIAUCSL)"
 	},
 	rates: {
-		"treasury10y": .0499,
-		"baaCorporate": .065,
-		"asOf": "2026-11-20",
+		"treasury10y": .0497,
+		"baaCorporate": .0651,
+		"asOf": "2026-11-27",
 		"source": "FRED: 10-year Treasury yield (DGS10), Moody's Baa corporate bond yield (DBAA)"
 	},
 	costOfCapital: {
@@ -29,95 +29,95 @@ var current = {
 		"source": "Aswath Damodaran, NYU Stern: cost of capital by industry, US companies"
 	},
 	capacityFactors: {
-		"solar": .2398,
-		"wind": .3431,
-		"period": "2025-09 to 2026-08",
-		"asOf": "2026-08",
+		"solar": .2392,
+		"wind": .3471,
+		"period": "2025-10 to 2026-09",
+		"asOf": "2026-09",
 		"source": "EIA Electric Power Monthly, Table 6.07.B (utility-scale fleet, trailing 12 months)"
 	},
 	onPeak: {
 		"CAISO": {
 			"hub": "SP15 EZ Gen DA LMP Peak",
-			"onPeakPrice": 27.78,
-			"days": 217
+			"onPeakPrice": 27.66,
+			"days": 221
 		},
 		"PJM": {
 			"hub": "PJM WH Real Time Peak",
-			"onPeakPrice": 91.83,
-			"days": 222
+			"onPeakPrice": 92.85,
+			"days": 226
 		},
 		"MISO": {
 			"hub": "Indiana Hub RT Peak",
-			"onPeakPrice": 94.16,
-			"days": 44
+			"onPeakPrice": 95.12,
+			"days": 43
 		},
 		"ISO-NE": {
 			"hub": "Nepool MH DA LMP Peak",
-			"onPeakPrice": 80.36,
-			"days": 199
+			"onPeakPrice": 79.65,
+			"days": 201
 		}
 	},
 	markets: {
 		"ERCOT": {
 			"hub": "HB_NORTH",
-			"atcPrice": 34.89,
-			"negativeHourShare": .0072,
+			"atcPrice": 34.67,
+			"negativeHourShare": .0074,
 			"hours": 8734,
-			"period": "2025-11-20 to 2026-11-18",
-			"solarCapture": .6864,
-			"windCapture": .8868
+			"period": "2025-11-27 to 2026-11-25",
+			"solarCapture": .686,
+			"windCapture": .8863
 		},
 		"CAISO": {
 			"hub": "TH_SP15_GEN-APND",
-			"atcPrice": 32.72,
-			"negativeHourShare": .1096,
+			"atcPrice": 29.65,
+			"negativeHourShare": .0895,
 			"hours": 648,
-			"period": "2025-11-20 to 2026-11-20",
-			"solarCapture": .5494,
-			"windCapture": 1.0355
+			"period": "2025-11-27 to 2026-11-27",
+			"solarCapture": .551,
+			"windCapture": .9272
 		},
 		"MISO": {
 			"hub": "INDIANA.HUB",
-			"atcPrice": 61.25,
+			"atcPrice": 53.55,
 			"negativeHourShare": 0,
 			"hours": 648,
-			"period": "2025-11-20 to 2026-11-20",
-			"solarCapture": .9799,
-			"windCapture": .7835
+			"period": "2025-11-27 to 2026-11-27",
+			"solarCapture": 1.0187,
+			"windCapture": .9407
 		},
 		"SPP": {
 			"hub": "SPPSOUTH_HUB",
-			"atcPrice": 27.09,
-			"negativeHourShare": .1058,
-			"hours": 624,
-			"period": "2025-11-20 to 2026-11-20",
-			"solarCapture": 1.3352,
-			"windCapture": .8185
+			"atcPrice": 26.61,
+			"negativeHourShare": .0895,
+			"hours": 648,
+			"period": "2025-11-27 to 2026-11-27",
+			"solarCapture": 1.5098,
+			"windCapture": .8188
 		},
 		"NYISO": {
 			"hub": "CENTRL",
-			"atcPrice": 74.39,
+			"atcPrice": 54.78,
 			"negativeHourShare": 0,
 			"hours": 648,
-			"period": "2025-11-20 to 2026-11-20",
-			"windCapture": 1.0859
+			"period": "2025-11-27 to 2026-11-27",
+			"windCapture": 1.0059
 		},
 		"ISO-NE": {
 			"hub": ".H.INTERNAL_HUB",
-			"atcPrice": 80.88,
+			"atcPrice": 65.39,
 			"negativeHourShare": 0,
 			"hours": 648,
-			"period": "2025-11-20 to 2026-11-20",
-			"solarCapture": .8936,
-			"windCapture": 1.0023
+			"period": "2025-11-27 to 2026-11-27",
+			"solarCapture": .9135,
+			"windCapture": .9769
 		}
 	},
 	window: {
-		"start": "2025-11-20",
-		"end": "2026-11-19",
+		"start": "2025-11-27",
+		"end": "2026-11-26",
 		"sampledEveryDays": 14
 	},
-	generatedAt: "2026-11-23T22:06:36Z",
+	generatedAt: "2026-11-30T23:28:48Z",
 	sources: [
 		{
 			"id": "fred-inflation",
