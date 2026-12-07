@@ -19,23 +19,23 @@ If Node isn’t available, apply the checks by hand: evaluate each check’s con
 
 Benchmarks come from public market data refreshed weekly (see "Market data" below) or, where no free source exists, from dated defaults. Strike and REC prices have no free feed: search the web for the latest LevelTen PPA Price Index and a current REC quote for the right product, tell the user what you found, and compare them with the model.
 
-## Market data (refreshed 2026-11-30)
+## Market data (refreshed 2026-12-07)
 
 The calculator already uses these. Quote them when you explain a correction.
 
-- Inflation bond markets expect over 10 years: 2.21%. Last 12 months (CPI, 2026-10): 4.08%. 2022 peak: 8.98%. _(FRED: 10-year breakeven inflation (T10YIE), 5-year forward inflation expectation (T5YIFR), CPI (CPIAUCSL), 2026-11-30)_
-- 10-year Treasury: 4.97%; Baa corporate bonds: 6.51%. _(FRED: 10-year Treasury yield (DGS10), Moody's Baa corporate bond yield (DBAA), 2026-11-27)_
+- Inflation bond markets expect over 10 years: 2.17%. Last 12 months (CPI, 2026-10): 4.08%. 2022 peak: 8.98%. _(FRED: 10-year breakeven inflation (T10YIE), 5-year forward inflation expectation (T5YIFR), CPI (CPIAUCSL), 2026-12-07)_
+- 10-year Treasury: 4.99%; Baa corporate bonds: 6.53%. _(FRED: 10-year Treasury yield (DGS10), Moody's Baa corporate bond yield (DBAA), 2026-12-04)_
 - US cost of capital: 6.96% overall; 5.21% to 8.48% across 94 industries. _(Aswath Damodaran, NYU Stern: cost of capital by industry, US companies, 2026-01-05)_
 - US fleet capacity factors: solar 23.9%, wind 34.7%, 2025-10 to 2026-09. _(EIA Electric Power Monthly, Table 6.07.B (utility-scale fleet, trailing 12 months))_
 
 | Market | Hub | Avg day-ahead price | Negative-price hours | Solar capture | Wind capture | Period |
 |---|---|---|---|---|---|---|
-| ERCOT | HB_NORTH | $34.67/MWh | 0.74% | 68.6% | 88.6% | 2025-11-27 to 2026-11-25 |
-| CAISO | TH_SP15_GEN-APND | $29.65/MWh | 8.95% | 55.1% | 92.7% | 2025-11-27 to 2026-11-27 |
-| MISO | INDIANA.HUB | $53.55/MWh | 0% | 101.9% | 94.1% | 2025-11-27 to 2026-11-27 |
-| SPP | SPPSOUTH_HUB | $26.61/MWh | 8.95% | 151% | 81.9% | 2025-11-27 to 2026-11-27 |
-| NYISO | CENTRL | $54.78/MWh | 0% | n/a | 100.6% | 2025-11-27 to 2026-11-27 |
-| ISO-NE | .H.INTERNAL_HUB | $65.39/MWh | 0% | 91.3% | 97.7% | 2025-11-27 to 2026-11-27 |
+| ERCOT | HB_NORTH | $34.28/MWh | 0.86% | 68.5% | 88.8% | 2025-12-04 to 2026-12-02 |
+| CAISO | TH_SP15_GEN-APND | $32.50/MWh | 11% | 54.1% | 106.8% | 2025-12-04 to 2026-12-04 |
+| MISO | INDIANA.HUB | $60.51/MWh | 0% | 97.3% | 77.8% | 2025-12-04 to 2026-12-04 |
+| SPP | SPPSOUTH_HUB | $25.82/MWh | 11.1% | 142.9% | 81.6% | 2025-12-04 to 2026-12-04 |
+| NYISO | CENTRL | $73.67/MWh | 0% | n/a | 107.7% | 2025-12-04 to 2026-12-04 |
+| ISO-NE | .H.INTERNAL_HUB | $79.86/MWh | 0% | 93.1% | 98.6% | 2025-12-04 to 2026-12-04 |
 
 Not refreshed this time: Expected solar output by region (NREL PVWatts) (failed); Hourly day-ahead prices, PJM (WESTERN HUB) (skipped).
 
