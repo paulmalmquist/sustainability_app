@@ -19,7 +19,7 @@ If Node isn’t available, apply the checks by hand: evaluate each check’s con
 
 Benchmarks come from public market data refreshed weekly (see "Market data" below) or, where no free source exists, from dated defaults. Strike and REC prices have no free feed: search the web for the latest LevelTen PPA Price Index and a current REC quote for the right product, tell the user what you found, and compare them with the model.
 
-## Market data (refreshed 2026-12-15)
+## Market data (refreshed 2026-12-21)
 
 The calculator already uses these. Quote them when you explain a correction.
 
@@ -30,14 +30,14 @@ The calculator already uses these. Quote them when you explain a correction.
 
 | Market | Hub | Avg day-ahead price | Negative-price hours | Solar capture | Wind capture | Period |
 |---|---|---|---|---|---|---|
-| ERCOT | HB_NORTH | $33.96/MWh | 0.94% | 68.6% | 88.8% | 2025-12-12 to 2026-12-10 |
-| CAISO | TH_SP15_GEN-APND | $30.06/MWh | 9.1% | 54.3% | 97.2% | 2025-12-12 to 2026-12-12 |
-| MISO | INDIANA.HUB | $47.53/MWh | 0% | 97.6% | 91.2% | 2025-12-12 to 2026-12-12 |
-| SPP | SPPSOUTH_HUB | $25.20/MWh | 14.7% | 149.5% | 78.1% | 2025-12-12 to 2026-12-12 |
-| NYISO | CENTRL | $59.53/MWh | 0% | n/a | 99.1% | 2025-12-12 to 2026-12-12 |
-| ISO-NE | .H.INTERNAL_HUB | $68.47/MWh | 0% | 94.3% | 89.8% | 2025-12-12 to 2026-12-12 |
+| ERCOT | HB_NORTH | $33.67/MWh | 1.02% | 68.5% | 88.7% | 2025-12-18 to 2026-12-16 |
+| CAISO | TH_SP15_GEN-APND | $32.18/MWh | 11% | 53.8% | 106.4% | 2025-12-18 to 2026-12-18 |
+| MISO | INDIANA.HUB | $59.76/MWh | 0% | 97.9% | 78.2% | 2025-12-18 to 2026-12-18 |
+| SPP | SPPSOUTH_HUB | $24.74/MWh | 11.1% | 141.5% | 81.9% | 2025-12-18 to 2026-12-18 |
+| NYISO | CENTRL | $71.09/MWh | 0% | n/a | 108% | 2025-12-18 to 2026-12-18 |
+| ISO-NE | .H.INTERNAL_HUB | $74.50/MWh | 0% | 93.3% | 98.4% | 2025-12-18 to 2026-12-18 |
 
-Not refreshed this time: Expected solar output by region (NREL PVWatts) (failed); Hourly day-ahead prices, PJM (WESTERN HUB) (skipped).
+Not refreshed this time: Inflation expectations and CPI (FRED) (stale); Treasury and corporate bond yields (FRED) (stale); Expected solar output by region (NREL PVWatts) (failed); Hourly day-ahead prices, PJM (WESTERN HUB) (skipped).
 
 ## Input keys
 
