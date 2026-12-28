@@ -5,18 +5,18 @@ import { fileURLToPath } from "node:url";
 // src/engine/marketData.ts
 var current = {
 	inflation: {
-		"breakeven10y": .0214,
-		"forward5y5y": .0212,
+		"breakeven10y": .0213,
+		"forward5y5y": .0213,
 		"cpiYoY": .0373,
 		"cpiYoYMonth": "2026-11",
 		"cpiPeak2022": .0898,
-		"asOf": "2026-12-14",
+		"asOf": "2026-12-24",
 		"source": "FRED: 10-year breakeven inflation (T10YIE), 5-year forward inflation expectation (T5YIFR), CPI (CPIAUCSL)"
 	},
 	rates: {
-		"treasury10y": .05,
-		"baaCorporate": .0656,
-		"asOf": "2026-12-11",
+		"treasury10y": .0496,
+		"baaCorporate": .0655,
+		"asOf": "2026-12-22",
 		"source": "FRED: 10-year Treasury yield (DGS10), Moody's Baa corporate bond yield (DBAA)"
 	},
 	costOfCapital: {
@@ -29,109 +29,107 @@ var current = {
 		"source": "Aswath Damodaran, NYU Stern: cost of capital by industry, US companies"
 	},
 	capacityFactors: {
-		"solar": .2392,
-		"wind": .3471,
-		"period": "2025-10 to 2026-09",
-		"asOf": "2026-09",
+		"solar": .2382,
+		"wind": .3438,
+		"period": "2025-11 to 2026-10",
+		"asOf": "2026-10",
 		"source": "EIA Electric Power Monthly, Table 6.07.B (utility-scale fleet, trailing 12 months)"
 	},
 	onPeak: {
 		"CAISO": {
 			"hub": "SP15 EZ Gen DA LMP Peak",
-			"onPeakPrice": 27.19,
-			"days": 217
+			"onPeakPrice": 27.17,
+			"days": 221
 		},
 		"PJM": {
 			"hub": "PJM WH Real Time Peak",
-			"onPeakPrice": 91.98,
-			"days": 222
+			"onPeakPrice": 91.67,
+			"days": 225
 		},
 		"MISO": {
 			"hub": "Indiana Hub RT Peak",
-			"onPeakPrice": 95.65,
-			"days": 42
+			"onPeakPrice": 96.81,
+			"days": 41
 		},
 		"ISO-NE": {
 			"hub": "Nepool MH DA LMP Peak",
-			"onPeakPrice": 73.83,
-			"days": 198
+			"onPeakPrice": 72.41,
+			"days": 200
 		}
 	},
 	markets: {
 		"ERCOT": {
 			"hub": "HB_NORTH",
-			"atcPrice": 33.67,
+			"atcPrice": 33.59,
 			"negativeHourShare": .0102,
 			"hours": 8734,
-			"period": "2025-12-18 to 2026-12-16",
-			"solarCapture": .6855,
-			"windCapture": .8874
+			"period": "2025-12-25 to 2026-12-23",
+			"solarCapture": .686,
+			"windCapture": .8867
 		},
 		"CAISO": {
 			"hub": "TH_SP15_GEN-APND",
-			"atcPrice": 32.18,
-			"negativeHourShare": .1096,
+			"atcPrice": 29.59,
+			"negativeHourShare": .0895,
 			"hours": 648,
-			"period": "2025-12-18 to 2026-12-18",
-			"solarCapture": .5375,
-			"windCapture": 1.0642
+			"period": "2025-12-25 to 2026-12-25",
+			"solarCapture": .5366,
+			"windCapture": .9555
 		},
 		"MISO": {
 			"hub": "INDIANA.HUB",
-			"atcPrice": 59.76,
+			"atcPrice": 52.46,
 			"negativeHourShare": 0,
 			"hours": 648,
-			"period": "2025-12-18 to 2026-12-18",
-			"solarCapture": .9787,
-			"windCapture": .7821
+			"period": "2025-12-25 to 2026-12-25",
+			"solarCapture": 1.0176,
+			"windCapture": .9277
 		},
 		"SPP": {
 			"hub": "SPPSOUTH_HUB",
-			"atcPrice": 24.74,
-			"negativeHourShare": .1106,
-			"hours": 624,
-			"period": "2025-12-18 to 2026-12-18",
-			"solarCapture": 1.4147,
-			"windCapture": .8189
+			"atcPrice": 25.56,
+			"negativeHourShare": .0957,
+			"hours": 648,
+			"period": "2025-12-25 to 2026-12-25",
+			"solarCapture": 1.405,
+			"windCapture": .8347
 		},
 		"NYISO": {
 			"hub": "CENTRL",
-			"atcPrice": 71.09,
+			"atcPrice": 51.12,
 			"negativeHourShare": 0,
 			"hours": 648,
-			"period": "2025-12-18 to 2026-12-18",
-			"windCapture": 1.0801
+			"period": "2025-12-25 to 2026-12-25",
+			"windCapture": .9151
 		},
 		"ISO-NE": {
 			"hub": ".H.INTERNAL_HUB",
-			"atcPrice": 74.5,
+			"atcPrice": 60.96,
 			"negativeHourShare": 0,
 			"hours": 648,
-			"period": "2025-12-18 to 2026-12-18",
-			"solarCapture": .9326,
-			"windCapture": .9843
+			"period": "2025-12-25 to 2026-12-25",
+			"solarCapture": .9641,
+			"windCapture": .9044
 		}
 	},
 	window: {
-		"start": "2025-12-18",
-		"end": "2026-12-17",
+		"start": "2025-12-25",
+		"end": "2026-12-24",
 		"sampledEveryDays": 14
 	},
-	generatedAt: "2026-12-21T19:51:47Z",
+	generatedAt: "2026-12-28T20:55:48Z",
 	sources: [
 		{
 			"id": "fred-inflation",
 			"name": "Inflation expectations and CPI (FRED)",
 			"url": "https://fred.stlouisfed.org/series/T10YIE",
-			"status": "stale",
-			"detail": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE"
+			"status": "ok"
 		},
 		{
 			"id": "fred-rates",
 			"name": "Treasury and corporate bond yields (FRED)",
 			"url": "https://fred.stlouisfed.org/series/DGS10",
-			"status": "stale",
-			"detail": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DBAA"
+			"status": "ok"
 		},
 		{
 			"id": "damodaran",
